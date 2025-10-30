@@ -1,0 +1,15 @@
+{
+  "name": "swift-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build build.ts --outfile=Sources/SwiftCalculator/Resources/calculator.bundle.js --target=browser"
+  },
+  "dependencies": {
+    "calculator": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
